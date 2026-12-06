@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
-<title>The Pyrofani — Το Πυροφάνι · Salamina · Direction A · Warm Taverna</title>
+<title>The Pyrofani — Το Πυροφάνι · Seafood Taverna · Salamina</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Noto+Serif:ital,wght@0,500;0,600;1,500&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -17,7 +17,7 @@
     --paper:#fbf7ec;
     --ink:#2e2015;
     --ink-soft:#5d4c39;
-    --terra:#b05127;
+    --terra:#9c4620;
     --terra-deep:#8f3e1c;
     --gold:#b98a2f;
     --gold-soft:#e7d3a1;
@@ -35,26 +35,7 @@
     --serif:"Cormorant Garamond","Noto Serif",Georgia,serif;
     --sans:"Manrope","Noto Sans",system-ui,sans-serif;
   }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --linen:#221910;
-      --linen-2:#2c2013;
-      --paper:#191008;
-      --ink:#f3e9d3;
-      --ink-soft:#cdbb9c;
-      --terra:#d97a4a;
-      --terra-deep:#e08a58;
-      --gold:#d9ab4e;
-      --gold-soft:#5a4620;
-      --olive:#a3ab84;
-      --olive-deep:#b9c09b;
-      --aegean:#6db3cc;
-      --aegean-deep:#8fc6da;
-      --line:#453723;
-      --bar-bg:#120b06;
-      --bar-ink:#f6efe1;
-    }
-  }
+  /* Light warm palette only: dark-mode vars made cream/olive sections unreadable */
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
@@ -147,7 +128,7 @@
   .btn-dir{background:transparent;color:var(--ink)}
   .hero-ctas .btn{border-radius:12px;border-width:1px}
   .hero-ctas .btn-call{
-    background:#c05a2e;border-color:rgba(255,214,178,.65);color:#fff8ec;
+    background:#a84a22;border-color:rgba(255,214,178,.65);color:#fff8ec;
     box-shadow:0 10px 26px rgba(10,5,2,.35);
   }
   .hero-ctas .btn-dir{
@@ -175,7 +156,7 @@
 
   /* ---------- Quick facts strip ---------- */
   .facts{
-    margin-top:2.6rem;background:var(--olive-deep);color:#f4efdd;
+    margin-top:2.6rem;background:#3f452b;color:#f7f2e2;
   }
   .facts .wrap{display:grid;gap:0;padding-top:0;padding-bottom:0}
   .fact{padding:1.1rem 0;border-bottom:1px solid rgba(244,239,221,.22)}
@@ -189,7 +170,7 @@
   .story-photo{position:relative}
   .story-photo img{width:100%;height:420px;object-fit:cover}
   .story-photo figcaption{
-    position:absolute;left:0;bottom:0;background:var(--ink);color:var(--linen);
+    position:absolute;left:0;bottom:0;background:#2e2015;color:#f6efe1;
     font-size:.8rem;font-weight:700;letter-spacing:.06em;padding:.5rem .9rem;
   }
   .story-copy p{color:var(--ink-soft);margin:0 0 1rem;max-width:58ch}
@@ -245,7 +226,7 @@
   .g-item{position:relative;overflow:hidden}
   .g-item img{width:100%;height:100%;object-fit:cover}
   .g-item figcaption{
-    position:absolute;left:0;bottom:0;background:var(--ink);color:var(--linen);
+    position:absolute;left:0;bottom:0;background:#2e2015;color:#f6efe1;
     font-size:.8rem;font-weight:700;padding:.45rem .8rem;letter-spacing:.04em;
   }
   .g-a{height:300px}
@@ -292,7 +273,7 @@
   }
   .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
   .btn-submit{
-    background:var(--ink);color:var(--linen);border-color:var(--ink);
+    background:#2e2015;color:#f6efe1;border-color:var(--ink);
     font-size:1.05rem;padding:.9rem 1.6rem;justify-self:start;
   }
   .form-msg{
@@ -306,11 +287,11 @@
   /* ---------- Footer ---------- */
   footer{padding:2.6rem 0 2rem}
   .studio-banner{
-    background:var(--ink);color:var(--linen);padding:1.6rem 1.4rem;
+    background:#2e2015;color:#f6efe1;padding:1.6rem 1.4rem;
   }
   .studio-banner .sb-k{font-size:.74rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft);margin:0 0 .4rem}
   .studio-banner h3{font-family:var(--serif);font-size:1.7rem;margin:0 0 .4rem;font-weight:700}
-  .studio-banner p{margin:0;color:#d8cbae;font-size:.95rem;max-width:60ch}
+  .studio-banner p{margin:0;color:#e6d9bc;font-size:.95rem;max-width:60ch}
   .fineprint{font-size:.84rem;color:var(--ink-soft);margin:1.4rem 0 0;max-width:70ch}
   .fineprint + .fineprint{margin-top:.5rem}
 
@@ -628,7 +609,7 @@
   <div class="wrap">
     <div class="studio-banner">
       <p class="sb-k">Concept by Obsidian Studio</p>
-      <h3>Direction A — Warm Taverna Premium</h3>
+      <h3>Under the lanterns, by the water</h3>
       <p>This is a free website concept made for The Pyrofani by Obsidian Studio, to show what the taverna's own site could look like. The restaurant currently has no website. Facts — name, address, phone, rating and hours — are taken from its public Google listing.</p>
     </div>
     <p class="fineprint">Photography is illustrative: the photos show Greek seaside taverna food and atmosphere of the kind served here; they are not photographs of this restaurant's own dishes or premises. The menu is a concept menu — typical dishes of a Greek seafood taverna, shown without prices; the taverna's own menu is available on the day.</p>
